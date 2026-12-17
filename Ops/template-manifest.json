@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "purpose": "architecture-only name-agnostic clean seed; no inherited approvals",
+  "updated": "2026-12-17",
+  "directories": [
+    "Archive",
+    "Human",
+    "Ops",
+    "Ops/_shared",
+    "Ops/scripts",
+    "Ops/sessions",
+    "Ops/skills",
+    "Ops/skills/design-drift",
+    "Ops/skills/design-grill",
+    "Ops/skills/eval-harness",
+    "Ops/skills/eval-harness/references",
+    "Ops/skills/grill-me",
+    "Ops/skills/mcp-codemode",
+    "Ops/skills/mcp-codemode/scripts",
+    "Ops/skills/mcp-dependency-review",
+    "Ops/skills/mcp-dependency-review/scripts",
+    "Ops/skills/project-engineering",
+    "Ops/skills/project-engineering/references",
+    "Ops/skills/research",
+    "Ops/skills/session-end",
+    "Ops/skills/session-search",
+    "Ops/skills/session-start",
+    "Ops/skills/skill-creator",
+    "Ops/skills/skill-creator/scripts",
+    "Ops/skills/vault-context-maintenance",
+    "Ops/skills/vault-context-maintenance/references",
+    "Ops/skills/vault-context-maintenance/scripts",
+    "Ops/skills/vault-setup",
+    "Ops/tools",
+    "Ops/tools/vault-template",
+    "Ops/workspaces",
+    "Tools",
+    "Wiki",
+    "_Wiki_images",
+    "_templates",
+    "_templates/project",
+    "_templates/workspace"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 1061,
+      "sha256": "8ff36a45f822076f403869f652c9cf4dbe99f6fcd5f4e16e688a71ff925b1fd9"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 8431,
+      "sha256": "cee80766fca94f3616ab7f4890801509792fe503bd0051a2bc9aac3752f2c548"
+    },
+    {
+      "path": "Archive/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 156,
+      "sha256": "c49d37f58e4c4b31f8ae5128a2985761fa71adc196c0dd9f8f27b22b3720bb54"
+    },
+    {
+      "path": "Ops/CONTEXT.md",
+      "bytes": 3460,
+      "sha256": "5b1926ffca7e8f68b7ff58e5a1d02e8f6142abaa839b7bf10c663ffaa1803513"
+    },
+    {
+      "path": "Ops/HOST.md",
+      "bytes": 859,
+      "sha256": "1802b7b11d3dd7526d780e041c4052fd56676aef3ee2e4952177ad634664396d"
+    },
+    {
+      "path": "Ops/STATE.md",
+      "bytes": 532,
+      "sha256": "4847c08f573e0f13c85d7568109e5725c2f379352d50210e80654f4c0b0a3fe1"
+    },
+    {
+      "path": "Ops/_shared/agent-conventions.md",
+      "bytes": 4015,
+      "sha256": "bcece93c6e55d1984653a91436222f1ff2037960450ac61caade9c45f1baa161"
+    },
+    {
+      "path": "Ops/_shared/backup-policy.md",
+      "bytes": 1322,
+      "sha256": "79fecc6ef79ef08f760bcde67d57403de460dd0b4f11374119f3f8dbaccd4cad"
+    },
+    {
+      "path": "Ops/_shared/context-maps.md",
+      "bytes": 6502,
+      "sha256": "409fd87823b2b3495b64c7050cf1f6eb71836317a6c440a28408d9a3b895a2fd"
+    },
+    {
+      "path": "Ops/_shared/continuous-learning.md",
+      "bytes": 3764,
+      "sha256": "a88e2d5330722f150ac78d259da9ff482fd836ee51e4d1af453dc1d5f994a44e"
+    },
+    {
+      "path": "Ops/_shared/harness-rules.md",
+      "bytes": 4039,
+      "sha256": "79ef8a831ec92e3d7b8389849cae727c278be4d9a75f6a249a7de601a0ca65e8"
+    },
+    {
+      "path": "Ops/scripts/check-context-docs.py",
+      "bytes": 12301,
+      "sha256": "51594a5ac33c1541265a05b0e31963d390e658c2b68c818408f5935a1728bda1"
+    },
+    {
+      "path": "Ops/scripts/scaffold.py",
+      "bytes": 12951,
+      "sha256": "fa42d16a87aeab0b591b0aaec7c6abd200bc048da91e39af6b633e946b6116c9"
+    },
+    {
+      "path": "Ops/scripts/sync-harness-skills.py",
+      "bytes": 8214,
+      "sha256": "e9b99e5e9fbbcb77adcee993e7879c5ccfe97f7ae1c5be9831885e5d3138f516"
+    },
+    {
+      "path": "Ops/skills/_Index.md",
+      "bytes": 2834,
+      "sha256": "7a3412a1ef3794ce2473a956a2763801033f7aafc4fc17768ae517e500b9b02f"
+    },
+    {
+      "path": "Ops/skills/design-drift/SKILL.md",
+      "bytes": 6219,
+      "sha256": "1401c87374c3e38e89bfa50bf5af315b0b26569ee86b96ff9bdc51d08345ceae"
+    },
+    {
+      "path": "Ops/skills/design-grill/SKILL.md",
+      "bytes": 4134,
+      "sha256": "da3ac6297087d2fdfc9a9273d133cdfaf0384de42199838410d85e0ec45a67a8"
+    },
+    {
+      "path": "Ops/skills/eval-harness/LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+    },
+    {
+      "path": "Ops/skills/eval-harness/SKILL.md",
+      "bytes": 5675,
+      "sha256": "9efc822f6f93c42696d2ffaf376e8884ea3bfb8d5aedeb57f275f4ad192be01b"
+    },
+    {
+      "path": "Ops/skills/eval-harness/references/eval-case.md",
+      "bytes": 1232,
+      "sha256": "2cff7ce6efb43f55f18672987c74cdf3266f5e442f16540d5cb55555b14f84e6"
+    },
+    {
+      "path": "Ops/skills/grill-me/SKILL.md",
+      "bytes": 2709,
+      "sha256": "a88c2496ac89182436178b8cb2dc60603652ee2a44e4bc1e58e406c84973bc53"
+    },
+    {
+      "path": "Ops/skills/mcp-codemode/SKILL.md",
+      "bytes": 5597,
+      "sha256": "1241fdbce630ab2dece0d92ae92c2c963484fb09e03019a85bb6f234b1e0b897"
+    },
+    {
+      "path": "Ops/skills/mcp-codemode/scripts/proxy.mjs",
+      "bytes": 22852,
+      "sha256": "75e6370c185fb83f803ed4c23075b46c0dbeda641b77147890e048c2332efcaf"
+    },
+    {
+      "path": "Ops/skills/mcp-codemode/scripts/smoke_proxy.py",
+      "bytes": 5214,
+      "sha256": "d4ce0064a83c64c63287f0745f1a5d1c187188c2d0c0caa337a95540ef2a9a6c"
+    },
+    {
+      "path": "Ops/skills/mcp-codemode/scripts/wrap_mcp.py",
+      "bytes": 8642,
+      "sha256": "3d2e0febf66ed523be723b400c594cb0621c874321041721e2c2a93e339e7b34"
+    },
+    {
+      "path": "Ops/skills/mcp-dependency-review/LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+    },
+    {
+      "path": "Ops/skills/mcp-dependency-review/SKILL.md",
+      "bytes": 6416,
+      "sha256": "a981997bcc67d611e05abe031010990f5d2b879b88dc8b61e503081a8176c47d"
+    },
+    {
+      "path": "Ops/skills/mcp-dependency-review/scripts/json_members.py",
+      "bytes": 1912,
+      "sha256": "64b6326c3b87265e2b8883fceb6622bc333fbd8698d2ed0a7805bca44194df85"
+    },
+    {
+      "path": "Ops/skills/project-engineering/SKILL.md",
+      "bytes": 9408,
+      "sha256": "fe3e4371dff1d92f9726c5f7c997aa0a0d6bae99b1de478c02829d2c2ead69ee"
+    },
+    {
+      "path": "Ops/skills/project-engineering/references/discovery.md",
+      "bytes": 2034,
+      "sha256": "2ab16cbb5adc50ff1b7988ca596baf4960aee86add0dee1c514bf938c21dd8c8"
+    },
+    {
+      "path": "Ops/skills/research/SKILL.md",
+      "bytes": 3748,
+      "sha256": "26cc5277690efba7703a0e13607f19a2509b88c7f4ca39287e0e1c6e924027f6"
+    },
+    {
+      "path": "Ops/skills/session-end/SKILL.md",
+      "bytes": 5242,
+      "sha256": "53ffae56b691b6d79f5b1ebdfecd19d23883fa9b779bc407cf1bc4e1f4300422"
+    },
+    {
+      "path": "Ops/skills/session-search/SKILL.md",
+      "bytes": 3682,
+      "sha256": "126df20fb3dcaa209a532339be3d594fe686c5cc8275bba3889ef70b16cdd6cb"
+    },
+    {
+      "path": "Ops/skills/session-start/SKILL.md",
+      "bytes": 2258,
+      "sha256": "4c8a0a92f5a2db07c0f70242ec14a4d7a3a6db6da4a23541d7290a845b960a90"
+    },
+    {
+      "path": "Ops/skills/skill-creator/SKILL.md",
+      "bytes": 4152,
+      "sha256": "8e9ba44be34774e6e66956a26ad4f91043100bf49cd9bd4bab9aa1debef794a0"
+    },
+    {
+      "path": "Ops/skills/skill-creator/scripts/layout.py",
+      "bytes": 2037,
+      "sha256": "7c1b654974f7f0cc9b37f1ee15f7278ee2335b4042c177db6ca9e1f6ec6d703e"
+    },
+    {
+      "path": "Ops/skills/vault-context-maintenance/SKILL.md",
+      "bytes": 5713,
+      "sha256": "2b69715739536744e900bb8d640931e6182c800d96e022206a325f68639a61fa"
+    },
+    {
+      "path": "Ops/skills/vault-context-maintenance/references/checkers.md",
+      "bytes": 3168,
+      "sha256": "6b7d1644eadc0712e573a2eb137a695b4e113323b78429158140d4179b33f979"
+    },
+    {
+      "path": "Ops/skills/vault-context-maintenance/scripts/check_links.py",
+      "bytes": 10227,
+      "sha256": "884782358c54b08152183bc18d585faa97a9fce255d12280fec7bb8ca3e327a6"
+    },
+    {
+      "path": "Ops/skills/vault-context-maintenance/scripts/check_skills.py",
+      "bytes": 15022,
+      "sha256": "b505f7446782574a5e71d173ff451fc4eec4a92e0a5df085a1d5cfbdec87cca2"
+    },
+    {
+      "path": "Ops/skills/vault-context-maintenance/scripts/test_check_skills.py",
+      "bytes": 21644,
+      "sha256": "bff83ca2c8ef77844b010e0bf9ca12162c48a25fa7cd60b8d9ad85dc5b72dbad"
+    },
+    {
+      "path": "Ops/skills/vault-setup/SKILL.md",
+      "bytes": 6188,
+      "sha256": "b3bd292c5e326ac43f5895b6d0f9a5ecc4344a86ee8a2510b18bfb5f45a324d9"
+    },
+    {
+      "path": "Ops/todo.md",
+      "bytes": 192,
+      "sha256": "43bba04d545d11da2ef367d453eb816e993bd5646c86331bfdca74e060a71cca"
+    },
+    {
+      "path": "Ops/tools/vault-template/manage.py",
+      "bytes": 23538,
+      "sha256": "3ff7d38ac51047f775d66c18a2856ffc132fc695a1b4d847f58e06e56ee0240b"
+    },
+    {
+      "path": "Ops/tools/vault-template/test_manage.py",
+      "bytes": 20061,
+      "sha256": "137774d3f69b83e866a54cae10d508d6af7f73e31cfaec6773ef02b7df08bfa7"
+    },
+    {
+      "path": "Ops/workspace-registry.json",
+      "bytes": 1398,
+      "sha256": "ca971bbae3440430eb625c4be37269d1ceb930f06076e38153f53e42a38b044a"
+    },
+    {
+      "path": "PROMPT-ONLY-SETUP.md",
+      "bytes": 9016,
+      "sha256": "8e04784684fb649446824c636466af35d5ccc605afc0fef63d091586840c9df5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9990,
+      "sha256": "099209631e4dc522861179814244c6a6799ac3fdd3045368f2cc51c2fa283283"
+    },
+    {
+      "path": "SCAFFOLD-SKELETON-PROMPT.md",
+      "bytes": 10411,
+      "sha256": "f6a3be7bb9cc752e5bb77ae10910af72873f9b83fc76e2199e2c10f776dfcafd"
+    },
+    {
+      "path": "START-HERE.md",
+      "bytes": 1981,
+      "sha256": "da639d1af92e1081b4f4d5bf4b84f22ce595a2ad8e61f3b2a72870707bae2708"
+    },
+    {
+      "path": "Wiki/_Index.md",
+      "bytes": 259,
+      "sha256": "7bcce7a39575c2e35fb82631c9e13242ebbff2850477018aed6cddc4d8acc2d1"
+    },
+    {
+      "path": "_Index.md",
+      "bytes": 1233,
+      "sha256": "d96d8ad56fc03cf537c685a4e299491fdd93ace48668463d46453f3951213446"
+    },
+    {
+      "path": "_inbox.md",
+      "bytes": 137,
+      "sha256": "3ebbf40c95fa7d76bb281612cbd061c59f1eb1cf5bfed944d638283c3b47924b"
+    },
+    {
+      "path": "_templates/project/BRIEF.md",
+      "bytes": 246,
+      "sha256": "635aabb8705cb9342c1de66528ce8f36d12df9f14f037c2f52f0ffe2b89cbb00"
+    },
+    {
+      "path": "_templates/project/CONTEXT.md",
+      "bytes": 958,
+      "sha256": "216f2c1043f240e02cc38a62c0c0313f2a613a58add831994057e20a5fcd6d9b"
+    },
+    {
+      "path": "_templates/project/CURRENT.md",
+      "bytes": 471,
+      "sha256": "67a502f6db2c969e425d131aaa8af52042b373ed0871d131c9aa7ef59f9e8821"
+    },
+    {
+      "path": "_templates/project/DESIGN.md",
+      "bytes": 182,
+      "sha256": "58b8ae181d08c8de6f2a5d15c4b285bd25b63da1965a5c46d52c36406d1dbf2a"
+    },
+    {
+      "path": "_templates/project/LOG.md",
+      "bytes": 178,
+      "sha256": "01e8985fa5f1d24cbcef3cb9499e3023ffe6f3f37567787352ddab242b148f92"
+    },
+    {
+      "path": "_templates/session.md",
+      "bytes": 546,
+      "sha256": "42ca47b20faaef9c6591fe17607c699bc717e4036928b88debbbee67121d50b4"
+    },
+    {
+      "path": "_templates/skill.md",
+      "bytes": 389,
+      "sha256": "838a46602c2202791a2a00232af73da5a45b5c22a2a60fdbecefb31f08a43752"
+    },
+    {
+      "path": "_templates/workspace/AGENTS.md",
+      "bytes": 252,
+      "sha256": "f0a4e85087595beba7dfb62a30c6b31408a5923e301232cc9ba564e65e4e1285"
+    },
+    {
+      "path": "_templates/workspace/CLAUDE.md",
+      "bytes": 94,
+      "sha256": "0da23f54e7ea3b46de93bc7052daf74c6ee63ddd088c81e694204fc106996862"
+    },
+    {
+      "path": "_templates/workspace/CONTEXT.md",
+      "bytes": 698,
+      "sha256": "c420fc320e4d3a907ff5ecd3ffffac93c5da52ab1b0c9ef286467918f726c7cb"
+    },
+    {
+      "path": "deploy.py",
+      "bytes": 4861,
+      "sha256": "599df9af9fad9dde6b47942a418e066dd23998a1ec2e5aea59b75955ad1a1faf"
+    }
+  ]
+}

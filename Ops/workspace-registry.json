@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "workspaces": [],
+  "skills": [
+    {
+      "name": "session-start",
+      "path": "Ops/skills/session-start/SKILL.md"
+    },
+    {
+      "name": "session-end",
+      "path": "Ops/skills/session-end/SKILL.md"
+    },
+    {
+      "name": "session-search",
+      "path": "Ops/skills/session-search/SKILL.md"
+    },
+    {
+      "name": "project-engineering",
+      "path": "Ops/skills/project-engineering/SKILL.md"
+    },
+    {
+      "name": "vault-context-maintenance",
+      "path": "Ops/skills/vault-context-maintenance/SKILL.md"
+    },
+    {
+      "name": "research",
+      "path": "Ops/skills/research/SKILL.md"
+    },
+    {
+      "name": "grill-me",
+      "path": "Ops/skills/grill-me/SKILL.md"
+    },
+    {
+      "name": "design-grill",
+      "path": "Ops/skills/design-grill/SKILL.md"
+    },
+    {
+      "name": "design-drift",
+      "path": "Ops/skills/design-drift/SKILL.md"
+    },
+    {
+      "name": "skill-creator",
+      "path": "Ops/skills/skill-creator/SKILL.md"
+    },
+    {
+      "name": "mcp-dependency-review",
+      "path": "Ops/skills/mcp-dependency-review/SKILL.md"
+    },
+    {
+      "name": "mcp-codemode",
+      "path": "Ops/skills/mcp-codemode/SKILL.md"
+    },
+    {
+      "name": "eval-harness",
+      "path": "Ops/skills/eval-harness/SKILL.md"
+    },
+    {
+      "name": "vault-setup",
+      "path": "Ops/skills/vault-setup/SKILL.md"
+    }
+  ]
+}
